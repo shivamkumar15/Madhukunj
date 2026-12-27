@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --color-navy-deep: #011E50;
+  --color-navy-royal: #01205A;
+  --color-navy-hover: #0B2D6D;
+  --color-cream-header: #FDF4E4;
+  --color-cream-canvas: #FDF3E3;
+  --color-cream-card: #FDF2DC;
+  --color-cream-soft: #FDEACD;
+  --color-cream-trust: #FDF5E6;
+  --color-gold: #C69841;
+  --color-gold-light: #DFBC6E;
+  --color-gold-dark: #9B7024;
+  --color-gold-line: #E0C585;
+  --color-crimson: #BE1E2D;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-cream-canvas);
+    color: var(--color-navy-deep);
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: var(--color-cream-canvas);
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.hero-left-fade {
+  background: linear-gradient(
+    to right,
+    rgba(253, 243, 227, 0.96) 0%,
+    rgba(253, 243, 227, 0.72) 22%,
+    rgba(253, 243, 227, 0) 56%
+  );
+}
+
+.hero-image-mask {
+  mask-image: linear-gradient(to right, transparent 0%, black 18%, black 100%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 18%, black 100%);
+}
+
+.hero-leaves-mask {
+  mask-image: linear-gradient(to right, black 0%, black 55%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, black 0%, black 55%, transparent 100%);
+}
+
+.trust-strip-shadow {
+  box-shadow: 0 10px 28px -8px rgba(1, 30, 80, 0.12), 0 2px 6px rgba(155, 112, 36, 0.08);
+}
+
+.product-card-border {
+  border: 1px solid #EBD7B1;
+}
+
+.product-card-bg {
+  background: linear-gradient(180deg, #FAE8C9 0%, #FBF0DC 58%, #FDF5E6 100%);
+}
+
+@keyframes gentle-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-toast {
+  animation: gentle-fade-up 200ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-toast {
+    animation: none;
+  }
+}
