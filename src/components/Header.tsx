@@ -107,7 +107,7 @@ export function Header({
             aria-label="Madhu Kunj Home"
           >
             <img
-              src="/assets/products/logo.png"
+              src={`${import.meta.env.BASE_URL}assets/products/logo.png`}
               alt="Madhu Kunj — Since 1996"
               className="h-12 w-auto object-contain"
               referrerPolicy="no-referrer"
@@ -152,7 +152,7 @@ export function Header({
             aria-label="Madhu Kunj Home"
           >
             <img
-              src="/assets/products/logo.png"
+              src={`${import.meta.env.BASE_URL}assets/products/logo.png`}
               alt="Madhu Kunj — Since 1996"
               className="h-14 w-auto object-contain"
               referrerPolicy="no-referrer"

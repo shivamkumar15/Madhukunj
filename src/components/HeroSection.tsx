@@ -36,7 +36,7 @@ export function HeroSection({ onExplore }: HeroSectionProps) {
         {/* Right Mogra refill pouch with stick window & jasmine */}
         <div className="pointer-events-none absolute inset-y-0 right-0 h-full w-[52%]">
           <img
-            src="/assets/mobile/hero-mogra.png"
+            src={`${import.meta.env.BASE_URL}assets/mobile/hero-mogra.png`}
             alt="Madhu Kunj Mogra 500 g masala incense refill pack with viewing window"
             className="hero-image-mask h-full w-full object-cover object-right"
             referrerPolicy="no-referrer"
@@ -91,7 +91,7 @@ export function HeroSection({ onExplore }: HeroSectionProps) {
       <div className="relative hidden overflow-hidden bg-[#FBF2DC] lg:block">
         {/* Decorative sunlit foliage on the far left */}
         <img
-          src="/assets/products/hero-leaves.png"
+          src={`${import.meta.env.BASE_URL}assets/products/hero-leaves.png`}
           alt=""
           aria-hidden="true"
           className="hero-leaves-mask pointer-events-none absolute inset-y-0 left-0 h-full w-32 object-cover object-left opacity-90"
@@ -112,7 +112,7 @@ export function HeroSection({ onExplore }: HeroSectionProps) {
         <div className="pointer-events-none absolute inset-0 mx-auto max-w-[1440px]">
           <div className="absolute inset-y-0 right-0 h-full w-[52%] overflow-hidden">
             <img
-              src="/assets/products/hero-scene.png"
+              src={`${import.meta.env.BASE_URL}assets/products/hero-scene.png`}
               alt="Madhu Kunj Pure Rose masala incense refill pack beside glowing incense sticks and red roses"
               className="hero-image-mask h-full w-full object-cover object-[center_52%]"
               referrerPolicy="no-referrer"

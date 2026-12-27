@@ -43,7 +43,7 @@ export function WhyChooseBanner() {
         {/* Right-side brass incense burner photograph with single crisp curved gold seam */}
         <div className="pointer-events-none hidden lg:block lg:absolute lg:inset-y-0 lg:right-0 lg:w-[41%] lg:overflow-hidden">
           <img
-            src="/assets/products/why-burner.png"
+            src={`${import.meta.env.BASE_URL}assets/products/why-burner.png`}
             alt="Smoking brass incense burner surrounded by white jasmine blossoms"
             className="h-full w-full object-cover object-[right_center]"
             referrerPolicy="no-referrer"
@@ -96,7 +96,7 @@ export function WhyChooseBanner() {
         {/* Mobile/Tablet Brass Incense Burner Photo */}
         <div className="relative overflow-hidden border-t-2 border-[#D8B364] lg:hidden">
           <img
-            src="/assets/products/why-burner.png"
+            src={`${import.meta.env.BASE_URL}assets/products/why-burner.png`}
             alt="Smoking brass incense burner surrounded by white jasmine blossoms"
             className="h-44 w-full scale-110 object-cover object-[86%_center] sm:h-52 sm:scale-100 sm:object-right"
             referrerPolicy="no-referrer"
