@@ -5,7 +5,6 @@ import {
   getCollectionProducts,
   type FragranceProduct,
 } from '../data/products';
-import { getCollectionMeta } from '../data/site';
 import { applyShopFilters, type ShopSort } from '../utils/cart';
 import { shopHash } from '../utils/router';
 import { ProductCard } from '../components/ProductCard';
@@ -24,12 +23,6 @@ const SORT_OPTIONS: Array<{ value: ShopSort; label: string }> = [
   { value: 'price-desc', label: 'Price: High to Low' },
   { value: 'name-asc', label: 'Name: A–Z' },
 ];
-
-function getTitle(collection: string): string {
-  if (collection === 'all') return 'All Products';
-  if (collection === 'refill-packs') return 'Refill Packs';
-  return getCollectionMeta(collection)?.title ?? 'Shop';
-}
 
 export function ShopPage({ collection, initialQuery, onAddToCart }: ShopPageProps) {
   const [query, setQuery] = useState(initialQuery);
@@ -71,16 +64,8 @@ export function ShopPage({ collection, initialQuery, onAddToCart }: ShopPageProp
 
   return (
     <div className="mx-auto max-w-[1240px] px-4 py-8 sm:px-6">
-      {/* Heading */}
-      <h1 className="font-editorial text-[28px] font-bold text-[#011E50] sm:text-[36px]">
-        {getTitle(collection)}
-      </h1>
-      <p className="mt-1 text-sm text-[#4D5C76]">
-        {filtered.length} {filtered.length === 1 ? 'product' : 'products'}
-      </p>
-
       {/* Search + Sort */}
-      <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center">
+      <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
         <div className="relative flex-1">
           <Search
             className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#8C6A2A]"
@@ -130,7 +115,7 @@ export function ShopPage({ collection, initialQuery, onAddToCart }: ShopPageProp
                   : 'text-[#4D5C76] hover:text-[#011E50]'
               }
             >
-              {tab.label} ({tab.count})
+              {tab.label}
             </a>
           );
         })}
