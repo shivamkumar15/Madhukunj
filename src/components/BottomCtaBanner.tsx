@@ -1,15 +1,11 @@
 import { ArrowRight } from 'lucide-react';
 import { CornerLotusArt, LeafSprigIcon } from './Icons';
+import { shopHash } from '../utils/router';
 
-interface BottomCtaBannerProps {
-  onShopNow: () => void;
-}
-
-export function BottomCtaBanner({ onShopNow }: BottomCtaBannerProps) {
+export function BottomCtaBanner() {
   return (
-    <section className="mx-auto max-w-[1200px] px-4 pb-10 pt-2 sm:px-6">
+    <section className="mx-auto max-w-[1240px] px-4 pb-8 pt-2 sm:px-6">
       <div className="relative overflow-hidden rounded-[18px] bg-[#011E50] px-6 py-8 shadow-[0_14px_30px_-14px_rgba(1,30,80,0.45)] sm:px-10 sm:py-9 lg:px-14">
-        {/* Delicate lotus line art corners */}
         <CornerLotusArt className="pointer-events-none absolute -bottom-2 left-0 hidden h-32 w-40 sm:block" />
         <CornerLotusArt className="pointer-events-none absolute -bottom-2 right-0 hidden h-32 w-40 sm:block" />
 
@@ -28,14 +24,13 @@ export function BottomCtaBanner({ onShopNow }: BottomCtaBannerProps) {
             </div>
           </div>
 
-          <button
-            type="button"
-            onClick={onShopNow}
-            className="group inline-flex shrink-0 cursor-pointer items-center gap-2.5 rounded-full bg-[#FDF5E6] px-7 py-3 text-[15px] font-semibold text-[#011E50] shadow-sm transition-all duration-150 hover:bg-white hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#DFBC6E] whitespace-nowrap"
+          <a
+            href={shopHash('all')}
+            className="group inline-flex shrink-0 items-center gap-2.5 rounded-full bg-[#FDF5E6] px-7 py-3 text-[15px] font-semibold text-[#011E50] shadow-sm transition-all duration-150 hover:-translate-y-0.5 hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#DFBC6E] whitespace-nowrap"
           >
-            <span>Shop Now</span>
+            <span>Shop All Products</span>
             <ArrowRight className="h-4 w-4 transition-transform duration-150 group-hover:translate-x-0.5" />
-          </button>
+          </a>
         </div>
       </div>
     </section>
