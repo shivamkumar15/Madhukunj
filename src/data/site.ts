@@ -3,11 +3,6 @@
 
 const BASE_URL = import.meta.env?.BASE_URL ?? '/';
 const asset = (relPath: string) => `${BASE_URL}${relPath}`;
-
-/* ------------------------------------------------------------------ */
-/* Brand & contact                                                     */
-/* ------------------------------------------------------------------ */
-
 export const BRAND = {
   name: 'Madhukunj',
   tagline: 'Agarbatti Ho Toh Madhukunj',
@@ -16,8 +11,9 @@ export const BRAND = {
   founded: 1996,
   factory:
     '502/1156, Ogalpada, Janla Industrial Estate, At/Po Janla, Dist. Khordha, Odisha – 752054, India',
-  office:
-    'Nuasahi, Siripur Nuasahi Baramunda, near City Womens College, Bhubaneswar, Odisha – 751003, India',
+    office:
+    '502/1156, Ogalpada, Janla Industrial Estate, At/Po Janla, Dist. Khordha, Odisha – 752054, India',
+  
   phone: '+91 90400 08686',
   phoneHref: 'tel:+919040008686',
   email: 'info@madhukunj.com',
