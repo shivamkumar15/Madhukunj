@@ -504,11 +504,15 @@ export const ABOUT: {
         title: 'India SME 100',
         description:
           'Recognized amongst the Top 100 SMEs of India by the India SME Forum.',
+        image: asset('assets/site/award-3.jpg'),
+        imageAlt: 'India SME 100 award announcement for Shri Balaji Incense Industries',
       },
       {
         title: 'MSME State Award',
         description:
           'was given by Sri Naveen Patnaik ji, Honorable CM of Odisha giving recognition as the best Entrepreneur in Micro Manufacturing category.',
+        image: asset('assets/site/award-8.png'),
+        imageAlt: 'Golden state award statuette with tricolour ribbon',
       },
       {
         title: 'Legendary Leader In Incense Sticks Industry',
@@ -520,19 +524,27 @@ export const ABOUT: {
       {
         title: 'Best Enterprise Award',
         description: 'was awarded by MSME for generating highest employment within Odisha.',
+        image: asset('assets/site/award-5.png'),
+        imageAlt: 'Brass and crystal excellence trophy',
       },
       {
         title: 'Best Entrepreneur Award',
         description: 'Best Entrepreneur Award was given by Andhra Bank.',
+        image: asset('assets/site/award-7.png'),
+        imageAlt: 'Gold medal with navy ribbon on a certificate folder',
       },
       {
         title: 'Brand of Odisha',
         description:
           'was awarded by marketing adguru Sri Prahlad Kakkar ji declaring Madhukunj as the best fragrance of Odisha.',
+        image: asset('assets/site/award-4.png'),
+        imageAlt: 'Golden award trophy with plaque',
       },
       {
         title: 'Best Brand Award',
         description: 'was given in an event organized by Brand Leadership Awards 2020.',
+        image: asset('assets/site/award-6.png'),
+        imageAlt: 'Glass and gold brand excellence trophy beside an incense holder',
       },
     ],
   },
